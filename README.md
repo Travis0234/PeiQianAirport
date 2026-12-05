@@ -1,6 +1,6 @@
 # 🌐 赔钱机场 - 低价直连机场
 
-> **更新月日：1127**
+> **更新月日：1205**
 
 **[ 👉 点击此处：前往赔钱机场官方注册地址](https://xn--mes358aby2apfg.com/register?code=pXm8pYJP&cover=sfw)**
 
