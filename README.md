@@ -20,7 +20,7 @@
 * **官网：** [赔钱机场 - Register](https://xn--mes358aby2apfg.com/register?code=pXm8pYJP&cover=sfw)
 * **我的邀请码：** [https://xn--mes358aby2apfg.com/register?code=pXm8pYJP&cover=sfw](https://xn--mes358aby2apfg.com/register?code=pXm8pYJP&cover=sfw)
 * **行业地位：** **6 元一个月**，**还有不限时**套餐，**备用很夯**！线路是**直连**架构，不是顶级专线，晚高峰和特殊时期的稳定性会比专线弱一些；适合**预算有限、轻度使用、备用**的朋友。
-* **博客评测：** [{直连} 赔钱机场 低价直连机场](https://travisblog.qzz.io/article/peiqian-review)
+* 🎁 最新优惠码与测速见博客评测：[{直连} 赔钱机场 低价直连机场](https://travisblog.qzz.io/article/peiqian-review)
 
 ---
 
